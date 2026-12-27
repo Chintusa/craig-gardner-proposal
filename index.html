@@ -1,0 +1,1273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0e3b39" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Growth Proposal · Craig Gardner (@cwdgardner) × HookLine Media</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Crect width='64' height='64' rx='16' fill='%230e3b39'/%3E%3Cpath d='M18 46V18h6.6v11h14.8V18H46v28h-6.6V34.6H24.6V46H18Z' fill='%23f7f1e8'/%3E%3Ccircle cx='50' cy='14' r='4.5' fill='%23ff6b4a'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Karla:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --teal: #0e3b39;
+        --teal-dark: #092927;
+        --teal-soft: #164f4c;
+        --cream: #f7f1e8;
+        --cream-card: #fcf9f4;
+        --white: #ffffff;
+        --coral: #ff6b4a;
+        --coral-dark: #e55535;
+        --ink: #132120;
+        --muted: #4c5e5c;
+        --border: rgba(14, 59, 57, 0.14);
+        --border-strong: rgba(14, 59, 57, 0.26);
+        --placeholder-bg: #fff4e5;
+        --placeholder-border: #d9822b;
+        --placeholder-text: #7a4100;
+        --radius: 16px;
+        --radius-sm: 10px;
+        --shadow: 0 12px 32px rgba(14, 59, 57, 0.08);
+        --max: 1040px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Karla", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: var(--ink);
+        background: var(--cream);
+        line-height: 1.6;
+        font-size: 17px;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      .font-display {
+        font-family: "Space Grotesk", sans-serif;
+        letter-spacing: -0.02em;
+        line-height: 1.15;
+        margin: 0;
+      }
+
+      p {
+        margin: 0 0 1rem;
+      }
+
+      p:last-child {
+        margin-bottom: 0;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .wrap {
+        width: 100%;
+        max-width: var(--max);
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* Sticky Navigation */
+      .doc-nav {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: rgba(14, 59, 57, 0.96);
+        backdrop-filter: blur(10px);
+        color: var(--cream);
+        border-bottom: 1px solid rgba(247, 241, 232, 0.12);
+      }
+
+      .doc-nav .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        min-height: 64px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: 1rem;
+        white-space: nowrap;
+      }
+
+      .brand-mark {
+        width: 28px;
+        height: 28px;
+        border-radius: 8px;
+        background: var(--cream);
+        color: var(--teal);
+        display: grid;
+        place-items: center;
+        font-weight: 700;
+        font-size: 0.95rem;
+        position: relative;
+      }
+
+      .brand-mark::after {
+        content: "";
+        position: absolute;
+        top: -2px;
+        right: -2px;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--coral);
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        overflow-x: auto;
+        scrollbar-width: none;
+        padding: 4px 0;
+      }
+
+      .nav-links::-webkit-scrollbar {
+        display: none;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: rgba(247, 241, 232, 0.8);
+        white-space: nowrap;
+        transition: color 0.15s ease;
+      }
+
+      .nav-links a:hover {
+        color: var(--white);
+      }
+
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 999px;
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 600;
+        font-size: 0.92rem;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+        transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+        white-space: nowrap;
+      }
+
+      .btn:active {
+        transform: scale(0.98);
+      }
+
+      .btn-coral {
+        background: var(--coral);
+        color: var(--white);
+      }
+
+      .btn-coral:hover {
+        background: var(--coral-dark);
+      }
+
+      .btn-outline-light {
+        background: transparent;
+        color: var(--cream);
+        border: 1px solid rgba(247, 241, 232, 0.35);
+      }
+
+      .btn-outline-light:hover {
+        background: rgba(247, 241, 232, 0.1);
+      }
+
+      .btn-teal {
+        background: var(--teal);
+        color: var(--cream);
+      }
+
+      .btn-teal:hover {
+        background: var(--teal-dark);
+      }
+
+      .btn-outline-dark {
+        background: transparent;
+        color: var(--teal);
+        border: 1.5px solid var(--border-strong);
+      }
+
+      .btn-outline-dark:hover {
+        background: rgba(14, 59, 57, 0.06);
+      }
+
+      /* Placeholder Badge */
+      .ph {
+        display: inline-block;
+        background: var(--placeholder-bg);
+        color: var(--placeholder-text);
+        border: 1px dashed var(--placeholder-border);
+        border-radius: 6px;
+        padding: 1px 7px;
+        font-size: 0.88em;
+        font-weight: 700;
+      }
+
+      /* Hero */
+      .hero {
+        background: var(--teal);
+        color: var(--cream);
+        padding: 56px 0 64px;
+        border-bottom: 4px solid var(--coral);
+      }
+
+      .hero-top {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 28px;
+        align-items: center;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 0.82rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--coral);
+        margin-bottom: 14px;
+      }
+
+      .hero h1 {
+        font-size: clamp(2.1rem, 4.8vw, 3.5rem);
+        color: var(--white);
+        margin-bottom: 18px;
+      }
+
+      .strike {
+        position: relative;
+        color: rgba(247, 241, 232, 0.52);
+        text-decoration: line-through;
+        text-decoration-color: var(--coral);
+        text-decoration-thickness: 3px;
+        display: inline-block;
+        margin-right: 8px;
+      }
+
+      .hero-sub {
+        font-size: 1.15rem;
+        color: rgba(247, 241, 232, 0.9);
+        max-width: 640px;
+        margin-bottom: 24px;
+      }
+
+      .client-photo-box {
+        width: 176px;
+        min-height: 164px;
+        border-radius: 20px;
+        background: linear-gradient(155deg, rgba(255, 255, 255, 0.09), rgba(22, 79, 76, 0.92));
+        border: 1px solid rgba(247, 241, 232, 0.24);
+        box-shadow: 0 14px 34px rgba(0, 0, 0, 0.18);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 18px 14px;
+        gap: 8px;
+        color: var(--cream);
+      }
+
+      .client-initials {
+        width: 58px;
+        height: 58px;
+        border-radius: 50%;
+        background: var(--coral);
+        color: var(--white);
+        display: grid;
+        place-items: center;
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: 1.35rem;
+        box-shadow: 0 6px 18px rgba(255, 107, 74, 0.3);
+      }
+
+      .client-photo-label {
+        font-size: 0.84rem;
+        line-height: 1.35;
+        color: rgba(247, 241, 232, 0.92);
+      }
+
+      .client-photo-label strong {
+        display: block;
+        color: var(--white);
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 0.95rem;
+      }
+
+      .client-photo-label a {
+        color: var(--coral);
+        text-decoration: none;
+        font-weight: 700;
+      }
+
+      .client-photo-label a:hover {
+        text-decoration: underline;
+      }
+
+      .review-quotes {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        margin-top: 16px;
+      }
+
+      .review-quote-card {
+        background: var(--cream-card);
+        border: 1px solid var(--border);
+        border-left: 4px solid var(--teal);
+        border-radius: var(--radius-sm);
+        padding: 18px 20px;
+      }
+
+      .review-quote-card blockquote {
+        margin: 0 0 10px;
+        font-size: 0.96rem;
+        color: var(--ink);
+        font-style: italic;
+        line-height: 1.55;
+      }
+
+      .review-quote-card cite {
+        display: block;
+        font-style: normal;
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 0.85rem;
+        font-weight: 700;
+        color: var(--teal);
+      }
+
+      .review-quote-card span {
+        display: block;
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+
+      .meta-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 28px;
+      }
+
+      .meta-card {
+        background: rgba(255, 255, 255, 0.07);
+        border: 1px solid rgba(247, 241, 232, 0.16);
+        border-radius: var(--radius-sm);
+        padding: 14px 16px;
+      }
+
+      .meta-label {
+        display: block;
+        font-size: 0.74rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: rgba(247, 241, 232, 0.68);
+        font-weight: 700;
+        margin-bottom: 4px;
+      }
+
+      .meta-value {
+        font-size: 0.96rem;
+        font-weight: 600;
+        color: var(--white);
+        word-break: break-word;
+      }
+
+      .meta-value a {
+        color: var(--cream);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      /* Stat Strip */
+      .stat-strip {
+        margin-top: 24px;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .stat-card {
+        background: var(--cream-card);
+        color: var(--ink);
+        border-radius: var(--radius-sm);
+        padding: 16px;
+        border: 1px solid var(--border);
+      }
+
+      .stat-num {
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 1.55rem;
+        font-weight: 700;
+        color: var(--teal);
+        margin-bottom: 4px;
+      }
+
+      .stat-desc {
+        font-size: 0.9rem;
+        color: var(--muted);
+        line-height: 1.35;
+      }
+
+      /* Sections */
+      main {
+        padding: 24px 0 64px;
+      }
+
+      section.prop-section {
+        padding: 44px 0;
+        border-bottom: 1px solid var(--border);
+        scroll-margin-top: 76px;
+      }
+
+      section.prop-section:last-of-type {
+        border-bottom: none;
+      }
+
+      .sec-head {
+        display: flex;
+        align-items: baseline;
+        gap: 14px;
+        margin-bottom: 22px;
+      }
+
+      .sec-num {
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 0.85rem;
+        font-weight: 700;
+        color: var(--white);
+        background: var(--teal);
+        padding: 5px 10px;
+        border-radius: 999px;
+        flex-shrink: 0;
+      }
+
+      .sec-title {
+        font-size: clamp(1.45rem, 2.8vw, 2rem);
+        color: var(--teal);
+      }
+
+      .card {
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 24px;
+        box-shadow: var(--shadow);
+      }
+
+      .card-cream {
+        background: var(--cream-card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 22px;
+      }
+
+      .note-box {
+        background: var(--white);
+        border-left: 5px solid var(--coral);
+        border-radius: var(--radius);
+        padding: 26px 28px;
+        box-shadow: var(--shadow);
+        font-size: 1.08rem;
+      }
+
+      /* Path / Journey */
+      .journey {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 14px;
+        position: relative;
+      }
+
+      .step-card {
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 20px;
+        box-shadow: var(--shadow);
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .step-badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        background: var(--teal);
+        color: var(--cream);
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        font-size: 0.9rem;
+      }
+
+      .step-card h3 {
+        font-size: 1.12rem;
+        color: var(--teal);
+      }
+
+      .step-card p {
+        font-size: 0.95rem;
+        color: var(--muted);
+      }
+
+      .step-arrow {
+        margin-top: auto;
+        font-size: 0.82rem;
+        font-weight: 700;
+        color: var(--coral);
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+
+      /* Grids */
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .grid-4 {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .card h3,
+      .card-cream h3 {
+        font-size: 1.12rem;
+        color: var(--teal);
+        margin-bottom: 10px;
+      }
+
+      .clean-list {
+        margin: 0;
+        padding-left: 18px;
+      }
+
+      .clean-list li {
+        margin-bottom: 8px;
+      }
+
+      .clean-list li:last-child {
+        margin-bottom: 0;
+      }
+
+      .week-tag {
+        display: inline-block;
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 0.8rem;
+        font-weight: 700;
+        color: var(--teal);
+        background: rgba(14, 59, 57, 0.09);
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 10px;
+      }
+
+      .rhythm-num {
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 2.1rem;
+        font-weight: 700;
+        color: var(--coral);
+        line-height: 1;
+        margin-bottom: 6px;
+      }
+
+      .permission-note {
+        margin-top: 16px;
+        padding: 14px 18px;
+        border-radius: var(--radius-sm);
+        background: rgba(14, 59, 57, 0.07);
+        border: 1px solid var(--border);
+        font-size: 0.95rem;
+        color: var(--teal-dark);
+        font-weight: 600;
+      }
+
+      /* Metrics pills */
+      .metrics-grid {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .metric-box {
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        padding: 16px 14px;
+        text-align: center;
+      }
+
+      .metric-box strong {
+        display: block;
+        font-family: "Space Grotesk", sans-serif;
+        color: var(--teal);
+        font-size: 1rem;
+        margin-bottom: 4px;
+      }
+
+      .metric-box span {
+        font-size: 0.86rem;
+        color: var(--muted);
+      }
+
+      /* Next steps */
+      .next-box {
+        background: var(--teal);
+        color: var(--cream);
+        border-radius: var(--radius);
+        padding: 32px;
+        display: grid;
+        grid-template-columns: 1.3fr 0.7fr;
+        gap: 24px;
+        align-items: center;
+      }
+
+      .next-box h3 {
+        color: var(--white);
+        font-size: 1.5rem;
+        margin-bottom: 12px;
+      }
+
+      .next-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      footer {
+        padding: 28px 0 44px;
+        text-align: center;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+
+      /* Responsive */
+      @media (max-width: 900px) {
+        .meta-grid,
+        .stat-strip,
+        .journey,
+        .grid-4 {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .metrics-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .grid-3 {
+          grid-template-columns: 1fr;
+        }
+
+        .next-box {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .nav-links {
+          display: none;
+        }
+
+        .hero-top {
+          grid-template-columns: 1fr;
+        }
+
+        .client-photo-box {
+          width: 100%;
+          max-width: 240px;
+        }
+
+        .review-quotes,
+        .meta-grid,
+        .stat-strip,
+        .journey,
+        .grid-2,
+        .grid-4,
+        .metrics-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .card,
+        .note-box,
+        .next-box {
+          padding: 20px;
+        }
+      }
+
+      /* Print / Save as PDF */
+      @media print {
+        @page {
+          margin: 14mm;
+          size: A4;
+        }
+
+        body {
+          background: #ffffff;
+          color: #111111;
+          font-size: 11pt;
+        }
+
+        .doc-nav,
+        .no-print {
+          display: none !important;
+        }
+
+        .hero {
+          background: #0e3b39 !important;
+          color: #ffffff !important;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+          padding: 24px 0;
+        }
+
+        section.prop-section {
+          padding: 20px 0;
+          break-inside: avoid;
+        }
+
+        .card,
+        .card-cream,
+        .step-card,
+        .note-box,
+        .next-box {
+          box-shadow: none;
+          break-inside: avoid;
+        }
+
+        .next-box {
+          background: #0e3b39 !important;
+          color: #ffffff !important;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+      }
+    </style>
+  </head>
+  <body id="top">
+    <nav class="doc-nav" aria-label="Proposal Sections">
+      <div class="wrap">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">H</span>
+          <span>HookLine Media</span>
+        </a>
+        <div class="nav-links">
+          <a href="#note">Note</a>
+          <a href="#path">The Path</a>
+          <a href="#fix-first">Fix First</a>
+          <a href="#four-weeks">4-Week Focus</a>
+          <a href="#rhythm">Rhythm</a>
+          <a href="#sales">Sales</a>
+          <a href="#tracking">Tracking</a>
+          <a href="#roles">Roles</a>
+          <a href="#fee">Fee</a>
+          <a href="#next">Next Steps</a>
+        </div>
+        <div class="nav-actions">
+          <button type="button" class="btn btn-outline-light" onclick="window.print()">
+            Save as PDF
+          </button>
+          <a class="btn btn-coral" href="#next">Reply to confirm</a>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="wrap">
+        <div class="hero-top">
+          <div>
+            <div class="eyebrow">Growth Proposal · December 2026</div>
+            <h1>
+              <span class="strike">Views that go nowhere</span>
+              <span>Views that bring you readers and group members.</span>
+            </h1>
+            <p class="hero-sub">
+              A simple four-week plan for Craig Gardner to connect his reels, free
+              session, book, and group coaching into one clear path.
+            </p>
+          </div>
+          <div class="client-photo-box" aria-label="Craig Gardner profile summary">
+            <div class="client-initials">CG</div>
+            <div class="client-photo-label">
+              <strong>Craig Gardner</strong>
+              <a href="https://www.instagram.com/cwdgardner" target="_blank" rel="noopener noreferrer">@cwdgardner</a><br />
+              Author &amp; Men's Coach · UK
+            </div>
+          </div>
+        </div>
+
+        <div class="meta-grid">
+          <div class="meta-card">
+            <span class="meta-label">Prepared For</span>
+            <div class="meta-value">
+              Craig Gardner<br />
+              <a href="https://www.instagram.com/cwdgardner" target="_blank" rel="noopener noreferrer">@cwdgardner</a><br />
+              Author of <em>Not Bad Enough to Change</em> · Men's Mindset &amp; Change Coach (UK)
+            </div>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Prepared By</span>
+            <div class="meta-value">
+              HookLine Media<br />
+              <a href="mailto:rajuramesh5757@gmail.com">rajuramesh5757@gmail.com</a>
+            </div>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Date &amp; Validity</span>
+            <div class="meta-value">
+              27 December 2026<br />
+              Valid until: 29 December 2026
+            </div>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Fee</span>
+            <div class="meta-value">
+              $500 USD (4 weeks)<br />
+              50 / 50: $250 upfront · $250 Week 4
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-strip">
+          <div class="stat-card">
+            <div class="stat-num">29 Dec</div>
+            <div class="stat-desc">Profile, links, and pinned posts fixed first.</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">3 Jan 2027</div>
+            <div class="stat-desc">Free hot seat session date.</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">4 Weeks</div>
+            <div class="stat-desc">Clear weekly focus from 28 Dec to 24 Jan.</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">1 Path</div>
+            <div class="stat-desc">Reel to free step to book to group.</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <!-- 01 Hero / Overview anchor -->
+      <section class="prop-section" id="overview">
+        <div class="sec-head">
+          <span class="sec-num">01</span>
+          <h2 class="sec-title">What this plan does</h2>
+        </div>
+        <div class="card">
+          <p>
+            This plan turns attention on Instagram into book readers and group coaching
+            members. It does not rely on tricks or complex systems. It puts your existing
+            offers in the right order so people know what to do next.
+          </p>
+        </div>
+      </section>
+
+      <!-- 02 Personal note -->
+      <section class="prop-section" id="note">
+        <div class="sec-head">
+          <span class="sec-num">02</span>
+          <h2 class="sec-title">A quick note</h2>
+        </div>
+        <div class="note-box">
+          <p>Craig,</p>
+          <p>
+            You already have the three pieces most people spend years building: your book
+            (<em>Not Bad Enough to Change: The Quiet Cost of a Life That Looks Fine</em>),
+            a free hot seat session on <strong>3 January 2027</strong>, and your group coaching.
+          </p>
+          <p>
+            Your core ideas—like &ldquo;starting in neutral&rdquo; after a setback, rebuilding
+            self-trust through small promises, and moving past a functional but &ldquo;meh&rdquo;
+            routine—already resonate deeply with men. Right now, those three offers sit next to
+            each other instead of leading from one to the next. This plan builds one clear path
+            between them, so someone who finds you on a reel can easily take the next step.
+          </p>
+        </div>
+      </section>
+
+      <!-- 03 The path -->
+      <section class="prop-section" id="path">
+        <div class="sec-head">
+          <span class="sec-num">03</span>
+          <h2 class="sec-title">The path from reel to group member</h2>
+        </div>
+        <div class="journey">
+          <div class="step-card">
+            <span class="step-badge">1</span>
+            <h3>Reel</h3>
+            <p>Someone watches a short video and sees you understand their problem.</p>
+            <div class="step-arrow">Next →</div>
+          </div>
+          <div class="step-card">
+            <span class="step-badge">2</span>
+            <h3>Free hot seat or free chapter</h3>
+            <p>They take one easy free step: join the 3 Jan session or grab a chapter.</p>
+            <div class="step-arrow">Next →</div>
+          </div>
+          <div class="step-card">
+            <span class="step-badge">3</span>
+            <h3>Book</h3>
+            <p>They buy and read the book, and see how your approach works.</p>
+            <div class="step-arrow">Next →</div>
+          </div>
+          <div class="step-card">
+            <span class="step-badge">4</span>
+            <h3>Group coaching</h3>
+            <p>Readers who want hands-on help join your group coaching.</p>
+            <div class="step-arrow">Goal</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 Fix first -->
+      <section class="prop-section" id="fix-first">
+        <div class="sec-head">
+          <span class="sec-num">04</span>
+          <h2 class="sec-title">Fix first (by 29 December)</h2>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>1. Bio</h3>
+            <p>
+              Make it clear who you help, what problem you solve, and what to click
+              first. No guesswork for a new visitor.
+            </p>
+          </div>
+          <div class="card">
+            <h3>2. Link order</h3>
+            <p>Put your links in the exact order of the path:</p>
+            <ol class="clean-list">
+              <li>Free hot seat (3 Jan 2027)</li>
+              <li>The book (<em>Not Bad Enough to Change</em>)</li>
+              <li>Group coaching</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h3>3. Three pinned posts</h3>
+            <p>Pin three posts at the top of your grid:</p>
+            <ol class="clean-list">
+              <li><strong>"Is this you?"</strong> — who you help</li>
+              <li><strong>The book story</strong> — why you wrote it</li>
+              <li><strong>How to work with me</strong> — the group</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 Four-week focus -->
+      <section class="prop-section" id="four-weeks">
+        <div class="sec-head">
+          <span class="sec-num">05</span>
+          <h2 class="sec-title">Four-week focus</h2>
+        </div>
+        <div class="grid-4">
+          <div class="card">
+            <span class="week-tag">28 Dec – 3 Jan</span>
+            <h3>Fill the hot seat</h3>
+            <p>
+              Point reels, stories, and comments toward the free 3 January 2027 hot seat
+              session.
+            </p>
+          </div>
+          <div class="card">
+            <span class="week-tag">4 – 10 Jan</span>
+            <h3>Sell the book</h3>
+            <p>
+              Share ideas from the book and invite people to get the free chapter or buy
+              their copy.
+            </p>
+          </div>
+          <div class="card">
+            <span class="week-tag">11 – 17 Jan</span>
+            <h3>Build trust</h3>
+            <p>
+              Show how your ideas work in real life with reader feedback and clips from
+              sessions.
+            </p>
+          </div>
+          <div class="card">
+            <span class="week-tag">18 – 24 Jan</span>
+            <h3>Sell the group</h3>
+            <p>
+              Invite readers and warm followers into group coaching with a clear next
+              step.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 Weekly rhythm -->
+      <section class="prop-section" id="rhythm">
+        <div class="sec-head">
+          <span class="sec-num">06</span>
+          <h2 class="sec-title">Weekly rhythm</h2>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="rhythm-num">3</div>
+            <h3>Reels per week</h3>
+            <p>Short videos that speak to one clear problem and point to one next step.</p>
+          </div>
+          <div class="card">
+            <div class="rhythm-num">1</div>
+            <h3>Carousel per week</h3>
+            <p>A simple swipe post that teaches one idea from your book or coaching.</p>
+          </div>
+          <div class="card">
+            <div class="rhythm-num">Daily</div>
+            <h3>Stories</h3>
+            <p>Quick behind-the-scenes clips, reminders, and direct links to the offer.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 Turning views into sales -->
+      <section class="prop-section" id="sales">
+        <div class="sec-head">
+          <span class="sec-num">07</span>
+          <h2 class="sec-title">Turning views into sales</h2>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Comment "STUCK" for the link</h3>
+            <p>
+              Ask viewers to comment <strong>"STUCK"</strong> on posts so you can send
+              them the right link directly.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Free chapter for an email</h3>
+            <p>
+              Offer a free chapter in exchange for an email address, so interested
+              people stay on your list.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Follow-up within 48 hours</h3>
+            <p>
+              Message or email people within 48 hours while the topic is still fresh on
+              their mind.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Reader reviews</h3>
+            <p>
+              Share real reviews from readers of <em>Not Bad Enough to Change</em> to help new
+              followers trust the book and your group coaching right away.
+            </p>
+          </div>
+        </div>
+        <div class="review-quotes" aria-label="Real reader reviews">
+          <div class="review-quote-card">
+            <blockquote>
+              &ldquo;Just the title of Craig&rsquo;s book grabbed my attention as it really described
+              my life. Personal life, marriage, job all functional but at the end of the day,
+              meh&hellip; If you find the title hits something inside you buy it.&rdquo;
+            </blockquote>
+            <cite>Doug Bellows</cite>
+            <span>Reader review · Not Bad Enough to Change</span>
+          </div>
+          <div class="review-quote-card">
+            <blockquote>
+              &ldquo;I liked the idea of &lsquo;starting in neutral&rsquo; after a slip or when
+              breaking a streak, and taking an honest look at where you are&hellip; There&rsquo;s
+              something practical about making a small promise to yourself and keeping it.&rdquo;
+            </blockquote>
+            <cite>Joe Hubbell</cite>
+            <span>Reader review · Not Bad Enough to Change</span>
+          </div>
+        </div>
+        <div class="permission-note">
+          Permission rule: Member stories and hot seat clips are used only with
+          permission.
+        </div>
+      </section>
+
+      <!-- 08 What we track weekly -->
+      <section class="prop-section" id="tracking">
+        <div class="sec-head">
+          <span class="sec-num">08</span>
+          <h2 class="sec-title">What we track weekly</h2>
+        </div>
+        <p>We check five simple numbers each week to see what is working:</p>
+        <div class="metrics-grid">
+          <div class="metric-box">
+            <strong>Profile visits</strong>
+            <span>How many people check your page</span>
+          </div>
+          <div class="metric-box">
+            <strong>Link clicks</strong>
+            <span>How many tap your bio links</span>
+          </div>
+          <div class="metric-box">
+            <strong>Hot seat sign-ups</strong>
+            <span>People booked for the free session</span>
+          </div>
+          <div class="metric-box">
+            <strong>Book sales</strong>
+            <span>Copies sold each week</span>
+          </div>
+          <div class="metric-box">
+            <strong>New group members</strong>
+            <span>People joining group coaching</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 09 Who does what -->
+      <section class="prop-section" id="roles">
+        <div class="sec-head">
+          <span class="sec-num">09</span>
+          <h2 class="sec-title">Who does what</h2>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>HookLine Media (our tasks)</h3>
+            <ul class="clean-list">
+              <li>Optimize your Instagram bio, link order (3 Jan hot seat &rarr; book &rarr; group), and outline the 3 pinned posts by <strong>29 December</strong>.</li>
+              <li>Weekly topic research, hook direction, and CTA framing around <em>Not Bad Enough to Change</em>, &ldquo;starting in neutral&rdquo;, and your 100-day progress approach.</li>
+              <li>Edit <strong>3 Reels per week</strong> (retention cuts, captions, cover frames) and design <strong>1 carousel per week</strong>.</li>
+              <li>Write post captions, schedule approved content, and track the 5 weekly numbers (profile visits, link clicks, hot seat sign-ups, book sales, and new group members).</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Craig Gardner (your tasks)</h3>
+            <ul class="clean-list">
+              <li>Grant official Instagram partner/editor access for <strong>@cwdgardner</strong> <em>(never send passwords in chat)</em> and share your hot seat, book, and group coaching URLs plus a high-res headshot.</li>
+              <li>Batch-record raw clips for 3 Reels/week (~60 min/week) and post quick daily Story clips using our prompts.</li>
+              <li>Review and approve weekly content batches within <strong>48 hours</strong> so publishing stays on schedule.</li>
+              <li>Follow up with <strong>&ldquo;STUCK&rdquo;</strong> commenters and hot seat sign-ups within 48 hours, clear permission for any member stories/clips, and share weekly book sales &amp; group sign-up totals.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10 Fee, payment terms and what's not included -->
+      <section class="prop-section" id="fee">
+        <div class="sec-head">
+          <span class="sec-num">10</span>
+          <h2 class="sec-title">Fee, payment terms &amp; what's not included</h2>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Fee &amp; payment terms</h3>
+            <ul class="clean-list">
+              <li><strong>Fee:</strong> $500 USD for the 4-week cycle (28 Dec 2026 &ndash; 24 Jan 2027)</li>
+              <li><strong>Payment split:</strong> 50% ($250 USD) upfront to kick off by 28 Dec &middot; 50% ($250 USD) balance at the end of Week 4 (24 Jan 2027)</li>
+              <li><strong>Valid until:</strong> 29 December 2026</li>
+            </ul>
+          </div>
+          <div class="card-cream">
+            <h3>What's not included</h3>
+            <ul class="clean-list">
+              <li>Reel scripts and hooks</li>
+              <li>Post-by-post content calendars</li>
+              <li>Automation setup</li>
+            </ul>
+            <p style="margin-top: 10px; font-size: 0.94rem; color: var(--muted);">
+              Those items are delivered after payment is confirmed.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11 Next steps -->
+      <section class="prop-section" id="next">
+        <div class="sec-head">
+          <span class="sec-num">11</span>
+          <h2 class="sec-title">Next steps</h2>
+        </div>
+        <div class="next-box">
+          <div>
+            <h3>Ready to get started?</h3>
+            <ol class="clean-list">
+              <li>Reply to confirm you want to go ahead.</li>
+              <li>Complete the first payment ($250 USD upfront) via the payment link / invoice details sent upon confirmation.</li>
+              <li>We fix your bio, links, and pinned posts by <strong>29 December</strong>.</li>
+            </ol>
+          </div>
+          <div class="next-actions no-print">
+            <a
+              class="btn btn-coral"
+              href="mailto:rajuramesh5757@gmail.com?subject=Confirming%20Growth%20Proposal%20-%20Craig%20Gardner"
+            >
+              Reply to confirm
+            </a>
+            <button type="button" class="btn btn-outline-light" onclick="window.print()">
+              Save as PDF
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        Prepared for Craig Gardner (@cwdgardner) by HookLine Media · December 2026 ·
+        Private proposal (noindex)
+      </div>
+    </footer>
+  </body>
+</html>
