@@ -1,4 +1,4 @@
-# craig-gardener-proposal
+# craig-gardner-proposal
 
 Growth proposal prepared by **HookLine Media** for **Craig Gardner** (`@cwdgardner`), author of *Not Bad Enough to Change: The Quiet Cost of a Life That Looks Fine*.
 
